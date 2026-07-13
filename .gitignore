@@ -1,0 +1,4 @@
+*.o
+*.exe
+traffic_light
+.DS_Store
